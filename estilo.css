@@ -9,13 +9,17 @@ body {
 }
 
 .chat {
-    background: #222;
-    padding: 20px;
+    width: 90%;            /* Usa casi todo el ancho del celular */
+    max-width: 350px;      /* En computadoras no se verá gigante */
+    height: 400px;
+    margin: 20px auto;
+    padding: 15px;
+    background: rgba(34, 34, 34, 0.9);
     border-radius: 15px;
-    width: 300px;
-    height: 300px;
+    border: 2px solid #ff4b5c;
     overflow-y: auto;
-    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
 }
 
 .mensaje {
@@ -99,12 +103,10 @@ body {
 @keyframes mover2 { to { right: 35%; } }
 
 .foto-abrazo {
-    width: 250px;
+    width: 80%;            /* Tamaño ideal para la pantalla del cel */
+    max-width: 280px;
+    border-radius: 15px;
     border: 5px solid white;
-    border-radius: 20px;
-    margin-top: 50px;
-    z-index: 1000;
-    animation: aparecer 2s ease;
 }
 
 @keyframes aparecer {
@@ -119,4 +121,5 @@ body {
     margin-top: 20px;
     padding: 20px;
     z-index: 1000;
+
 }
